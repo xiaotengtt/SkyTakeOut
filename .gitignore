@@ -1,0 +1,22 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Build output
+**/target/
+build/
+out/
+*.class
+
+# Logs
+*.log
+
+# Local environment files
+.env
+application-dev.yml
+application-local.yml
+application-prod.yml
+
+# OS files
+.DS_Store
+Thumbs.db
